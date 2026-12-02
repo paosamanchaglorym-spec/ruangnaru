@@ -12,4 +12,5 @@ a { color: var(--link); }
 code { background: rgba(255,255,255,.08); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
 .links a { display: inline-block; margin-right: 12px; padding: 6px 16px; border-radius: 999px;
            background: var(--y); color: #1b1b1f; text-decoration: none; font-weight: 700; }
+.links a.yt { background: #ff0033; color: #fff; }
 footer { text-align: center; color: var(--muted); padding: 24px 16px 40px; font-size: .9em; }
